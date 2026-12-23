@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 
 // Root metadata is inherited by every product in this app — the ACTIVID site
-// under (main), plus invitation, kenangan, bbold, bol-bol-studio, satset and
+// under (main), plus invitation, kenangan, bbold, bol-bol-studio, satset, mapalus and
 // loit, which are separate brands with their own layout metadata. So keep this
 // to what is genuinely shared: no `title.template` (it would suffix every
 // brand's title) and no `alternates.canonical` (a root '/' canonical is

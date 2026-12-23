@@ -19,6 +19,7 @@ const logins = [
   { name: "links", load: async () => (await import("@/app/link/manage/actions")).loginLinkAdmin },
   { name: "invitation registration", load: async () => (await import("@/app/(invitation)/invitation/register/actions")).verifyInvitationRegisterPassword },
   { name: "affiliate approval", load: async () => (await import("@/app/(invitation)/invitation/verify-affiliate/actions")).verifyAdminPassword },
+  { name: "Mapalus projection", load: async () => (await import("@/app/mapalus/financial-projection/actions")).unlockProjection },
 ];
 
 beforeEach(() => {

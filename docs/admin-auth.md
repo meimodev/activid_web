@@ -6,6 +6,7 @@ Set `ADMIN_PASSWORD` and `SESSION_SECRET` once in the server environment. Use a 
 - `/link/manage` — redirect links.
 - `/invitation/register` — invitation registration and editing.
 - `/invitation/verify-affiliate` — affiliate approval.
+- `/mapalus/financial-projection` — saving the shared Mapalus projection (Firestore `mapalusProjection/current`). Viewing needs no password.
 
 Move your existing admin password into `ADMIN_PASSWORD` before deploying. Remove `INVITATION_ADMIN_PASSWORD`, `LINK_ADMIN_PASSWORD`, and `VERIFY_ADMIN_PASSWORD`; these per-feature password settings are no longer read. There is no default password or legacy-password fallback.
 

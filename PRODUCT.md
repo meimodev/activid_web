@@ -36,6 +36,7 @@ system** across surfaces, and none should be invented.
 | `bol-bol-studio` | brand | playful, tactile | Booking studio. Motion is selective/playful (see memory). |
 | `loit` | brand | warm, trustworthy, transparent | Split-the-bill / shared-expense product landing. Casual Indonesian voice ("Uangnya ke mana?"). |
 | `satset` | brand | fast, practical, snappy | Restaurant POS that runs on the venue's own Wi-Fi. "SatSet" = quick/no-fuss. |
+| `mapalus` | brand | warm, grounded, local | Food, grocery and laundry delivery app for North Sulawesi, starting in Tondano. Dark charcoal + amber from the app's own design system. `/mapalus/financial-projection` leans product: an editable model per service, noindex, saved for everyone behind the admin password. |
 
 New surfaces default to `brand` until added here. When a task targets a surface,
 read its row before designing.
@@ -46,7 +47,7 @@ Varies by surface, since each sells a different thing:
 - **Agency site** — prospective clients evaluating the studio's craft.
 - **Invitation** — hosts creating an event page (marriage/birthday/event) and their guests viewing it on a phone.
 - **Kenangan** — event hosts managing an event, and guests capturing/browsing photos on their phones during the event.
-- **bbold / bol-bol-studio / loit / satset** — end customers of each respective product, arriving on a landing page.
+- **bbold / bol-bol-studio / loit / satset / mapalus** — end customers of each respective product, arriving on a landing page.
 
 Common thread: almost every visitor arrives on a **phone**.
 
